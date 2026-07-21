@@ -1,0 +1,64 @@
+{
+    "schema_version": 2,
+    "created_at": "2026-07-21T02:31:05.786487Z",
+    "harbor": {
+        "version": "0.20.0",
+        "is_editable": false
+    },
+    "n_concurrent_trials": 4,
+    "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+            "ApiUsageLimitError",
+            "VerifierOutputParseError",
+            "AgentSafetyRefusalError",
+            "AgentTimeoutError",
+            "ModelNotFoundError",
+            "RewardFileEmptyError",
+            "AgentAuthenticationError",
+            "VerifierTimeoutError",
+            "RewardFileNotFoundError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+    },
+    "trials": [
+        {
+            "schema_version": 1,
+            "task": {
+                "name": "log-report",
+                "type": "local",
+                "digest": "sha256:511e117e175f97b6bfe50c0d60001eea0a3adc401ef65a47383015305f516e7c",
+                "path": "/Users/amirahanwar/Downloads/log-report"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "nop",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "include_logs": [
+                    "ctrf.json"
+                ],
+                "disable": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "path": "/Users/amirahanwar/Downloads/log-report"
+    },
+    "trial_name": "log-report__3PZ5Kg5",
+    "trials_dir": "/Users/amirahanwar/Downloads/jobs/log-report-oracle-format-check",
+    "verifier": {
+        "include_logs": [
+            "ctrf.json"
+        ]
+    },
+    "job_id": "426d812c-665b-4ee0-8c1a-47c603a85e6c"
+}

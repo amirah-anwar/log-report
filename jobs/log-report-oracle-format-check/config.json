@@ -1,0 +1,14 @@
+{
+    "job_name": "log-report-oracle-format-check",
+    "jobs_dir": "/Users/amirahanwar/Downloads/jobs",
+    "verifier": {
+        "include_logs": [
+            "ctrf.json"
+        ]
+    },
+    "tasks": [
+        {
+            "path": "/Users/amirahanwar/Downloads/log-report"
+        }
+    ]
+}

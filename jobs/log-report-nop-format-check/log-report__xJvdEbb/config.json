@@ -1,0 +1,16 @@
+{
+    "task": {
+        "path": "/Users/amirahanwar/Downloads/log-report"
+    },
+    "trial_name": "log-report__xJvdEbb",
+    "trials_dir": "/Users/amirahanwar/Downloads/jobs/log-report-nop-format-check",
+    "agent": {
+        "name": "nop"
+    },
+    "verifier": {
+        "include_logs": [
+            "ctrf.json"
+        ]
+    },
+    "job_id": "ba490e72-12f9-4a32-ba2b-0fdfe142e294"
+}

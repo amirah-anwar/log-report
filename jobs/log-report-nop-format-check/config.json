@@ -1,0 +1,19 @@
+{
+    "job_name": "log-report-nop-format-check",
+    "jobs_dir": "/Users/amirahanwar/Downloads/jobs",
+    "verifier": {
+        "include_logs": [
+            "ctrf.json"
+        ]
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/Users/amirahanwar/Downloads/log-report"
+        }
+    ]
+}
